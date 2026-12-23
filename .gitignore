@@ -49,6 +49,9 @@ dist/
 
 # Local reference material and catalog generation files
 /Instructions/
+!/Instructions/
+/Instructions/*
+!/Instructions/clone-repository-into-another-repository.md
 /text-files/
 /generate_lab_catalog.py
 /lab_catalog.csv
